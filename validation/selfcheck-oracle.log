@@ -1,0 +1,30 @@
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : /tmp/tmpwc4vvnq7/output/sector.step(678 ents)  Write  Done[0m
+[sample] 7734 surface samples (0.7 s)
+[symmetry] 9 parts in 2 classes, 5 candidate axes
+[symmetry] order 8 about [0.0, -0.0, 1.0]: worst surface gap 6.14e-13 mm
+[symmetry] order 8 (1.9 s)
+[boundary] widest gap 34.4081 deg, boundary at 22.5000 deg
+[cut] sector written (2.5 s)
+ 
+tool finished in 3.1 s (user 61873)
+checks took 13.3 s
+PASS  finished_in_time  runtime_s=3.1, limit_s=600
+PASS  input_untouched  
+PASS  report_ok  
+PASS  order  reported=8, expected=8
+PASS  axis  rotation_mismatch_mm=0.0, limit_mm=0.001
+PASS  start_direction  length=1.0, dot_with_axis=0.0
+PASS  roles  problems=[]
+PASS  sector_boundaries  problems=[], min_clearance_mm=0.002
+PASS  step_readable  solids=2
+PASS  sector_geometry  points=23771, mismatched=0, in_two_solids=0, unmatched_solids=0, problems=[], examples=[], check_time_s=13.0
+PASS  volumes  problems=[]
+11/11 checks passed: every acceptance check holds for this assembly
