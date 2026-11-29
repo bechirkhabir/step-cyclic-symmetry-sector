@@ -1,6 +1,6 @@
 # Cyclic-symmetry sector extraction from STEP assemblies: a CAD-to-FEM benchmark task
 
-A benchmark task for AI coding agents, built for AfterQuery's Shiba program (`afterquery/step-cyclic-symmetry-sector`). The agent must write a command-line tool that finds the rotational symmetry of a multi-part STEP assembly and writes the one repeating sector that a cyclic-symmetry finite-element model needs.
+A benchmark task for AI coding agents. The agent must write a command-line tool that finds the rotational symmetry of a multi-part STEP assembly and writes the one repeating sector that a cyclic-symmetry finite-element model needs.
 
 The repository is the complete task bundle: the agent's starting workspace, the full specification, the acceptance cases with their exact answers, the checker, and a reference solution that passes every case.
 
